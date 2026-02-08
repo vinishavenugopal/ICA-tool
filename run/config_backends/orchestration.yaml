@@ -1,0 +1,9 @@
+# orchestration.yaml
+
+orchestration:
+  most_recent_run     : POPULATED_LATER # False, show latest N runs. True, automatically selects last run
+  auto_end_to_end     : POPULATED_LATER # False, shows user the stages ((QC --> DRAGEN --> QC --> Emedgene)) to run. True, automatically will run them all.
+  revisit_config_bssh_to_ica  : POPULATED_LATER # If False, will use the current contents of config_bssh_to_ica.yaml. If true, will always ask the user to confirm the BSSH and ICA projects and directories.
+  auto_dragen_size    : POPULATED_LATER # If False, asks user for size before launch. If true, will use the size set below
+  dragen_size         : POPULATED_LATER # Options: "Small", "Medium", "Large", "XLarge", "2XLarge", "3XLarge". If auto_dragen_size is False, ignored
+  borderlines_always_pass : False # Cannot be modified.

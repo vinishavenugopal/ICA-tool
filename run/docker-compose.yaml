@@ -1,0 +1,22 @@
+# Docker Compose YAML: How to run the container from the image.
+
+services: 
+  multiqc_runner: 
+    platform: linux/amd64
+    build: 
+      context: .. #repo root (blackhawk_PCH_QC) 
+      dockerfile: run/Dockerfile #path relative to context
+    image: multiqc_runner:dev 
+    
+    working_dir: /app/run
+    stdin_open: true
+    tty: true
+
+    environment:
+      - ICAV2_CONFIG_FILE=/app/run/credentials/icav2/config.yaml
+    volumes: 
+      - .:/app/run
+      - ./Synced_data:/app/run/Synced_data 
+      - ./Results:/app/run/Results
+      - ./credentials:/app/run/credentials
+      - ./credentials/icav2:/root/.icav2

@@ -1,0 +1,9 @@
+[2025-10-21 18:49:25-0400] monitor.sh: Starting simple continuous monitor (poll every 3600s). Press Ctrl+C to stop.
+[2025-10-21 18:49:26-0400] monitor.sh: Launching multiqc_runner for: WGS_S4_2025-09-18-Final_VAM_39812b_0885cb-3c04feaf-4c07-4d33-81c1-64f8969253c1 (fol.d24f9d3a0156443a707a08ddf621da9b)
+[2025-10-21 22:47:43-0400] monitor.sh: Recorded launch: WGS_S4_2025-09-18-Final_VAM_39812b_0885cb-3c04feaf-4c07-4d33-81c1-64f8969253c1 (fol.d24f9d3a0156443a707a08ddf621da9b)
+[2025-10-21 22:47:44-0400] monitor.sh: Latest already launched: WGS_S4_2025-09-18-Final_VAM_39812b_0885cb-3c04feaf-4c07-4d33-81c1-64f8969253c1 (fol.d24f9d3a0156443a707a08ddf621da9b).
+[2025-10-21 22:48:06-0400] Stopping.
+[2025-10-21 22:48:17-0400] monitor.sh: Starting simple continuous monitor (poll every 3600s). Press Ctrl+C to stop.
+[2025-10-21 22:48:18-0400] monitor.sh: Latest already launched: WGS_S4_2025-09-18-Final_VAM_39812b_0885cb-3c04feaf-4c07-4d33-81c1-64f8969253c1 (fol.d24f9d3a0156443a707a08ddf621da9b).
+[2025-10-21 22:48:19-0400] monitor.sh: Latest already launched: WGS_S4_2025-09-18-Final_VAM_39812b_0885cb-3c04feaf-4c07-4d33-81c1-64f8969253c1 (fol.d24f9d3a0156443a707a08ddf621da9b).
+[2025-10-21 22:48:27-0400] Stopping.

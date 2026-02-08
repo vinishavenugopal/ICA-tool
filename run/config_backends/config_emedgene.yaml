@@ -1,0 +1,7 @@
+cloud:
+  backend: emedgene
+  emedgene_email: POPULATED_LATER
+  emedgene_host: POPULATED_LATER
+  emedgene_password: POPULATED_LATER
+  storage_id: POPULATED_LATER
+

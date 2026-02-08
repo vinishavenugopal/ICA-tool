@@ -1,0 +1,25 @@
+services:
+  multiqc_runner:
+    image: docker.io/amvondras/blackhawk_pch_qc:latest
+    platform: linux/amd64 # keep while amd64-only images; remove if multi-arch
+    container_name: multiqc_runner
+    working_dir: /app/run
+    stdin_open: true
+    tty: true
+
+    environment:
+      - ICAV2_CONFIG_FILE=/app/run/credentials/icav2/config.yaml
+
+    # Prod: do NOT bind-mount the whole source tree
+    volumes:
+      - ./Synced_data:/app/run/Synced_data:rw
+      - ./Results:/app/run/Results:rw
+      
+      - ./credentials/icav2:/root/.icav2:rw
+      - ./credentials:/app/run/credentials:ro
+
+      - ./orchestration.yaml:/app/run/orchestration.yaml:rw
+      - ./config.yaml:/app/run/config.yaml:rw
+      - ./config_bssh_to_ica.yaml:/app/run/config_bssh_to_ica.yaml:rw
+
+    restart: unless-stopped

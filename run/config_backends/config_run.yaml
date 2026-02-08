@@ -1,0 +1,39 @@
+# config_ica.yaml
+
+local:
+  round: POPULATED_LATER # QC and analysis round: pre(alignment) or post(alignment)
+  qc-results-path     : POPULATED_LATER # timestamped path for QC results
+  local_sync_dir      : /app/run/Synced_data
+  local_results_root  : /app/run/Results
+  results_subdir      : Results
+
+cloud:
+  backend            : ica
+  
+  # Cloud paths
+  run_directory_post: POPULATED_LATER # path, DRAGEN outputs
+  run_directory_pre: POPULATED_LATER # path, FASTQ + QC files (ex. '/Test-Data/'))
+  run_directory_pre_id: POPULATED_LATER # id, FASTQ + QC files (ex. 'fol.5f3e2d7c-1a2b-3c4d-5e6f-7g8h9i0j1k2l')
+
+  # DRAGEN
+  selected_pipeline_id: POPULATED_LATER
+  selected_pipeline_name: POPULATED_LATER
+  DRAGEN_run_id: POPULATED_LATER
+  storage_size: POPULATED_LATER
+  user_reference: POPULATED_LATER
+  run_fol_id: POPULATED_LATER
+  emedgene_done: POPULATED_LATER
+  
+qc_lists:
+  final_pass_list_pre: POPULATED_LATER
+  final_pass_list_post: POPULATED_LATER
+
+config_bssh_to_ica: 
+  bssh_parent_dir_id: POPULATED_LATER
+  bssh_parent_dir_name: POPULATED_LATER
+  bssh_project_id: POPULATED_LATER
+  bssh_project_name: POPULATED_LATER
+  parent_dir_id: POPULATED_LATER
+  parent_dir_name: POPULATED_LATER
+  project_id: POPULATED_LATER
+  project_name: POPULATED_LATER

@@ -1,0 +1,16 @@
+# config_bssh_to_ica.yaml
+
+config_bssh_to_ica:
+  backend             : bssh_ica
+
+  # Basespace
+  bssh_project_id     : POPULATED_LATER
+  bssh_project_name   : POPULATED_LATER
+  bssh_parent_dir_id  : POPULATED_LATER
+  bssh_parent_dir_name  : POPULATED_LATER
+
+  # ICA
+  project_id          : POPULATED_LATER # ICA project ID, matches config_run_ica.yaml
+  project_name        : POPULATED_LATER # ICA project name, matches config_run_ica.yaml
+  parent_dir_id       : POPULATED_LATER
+  parent_dir_name     : POPULATED_LATER

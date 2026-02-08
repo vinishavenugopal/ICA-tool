@@ -1,0 +1,17 @@
+__pycache__/
+.DS_Store
+*.pyc
+*.pyo
+baked-cake-demo/
+nextflow/__pycache__
+run/.DS_Store
+run/credentials/
+run/Results/
+run/sync_backends/.DS_Store
+run/synced_data/
+thresholds/__pycache__/
+utils/__pycache__/
+run/validation-retrieve.yaml
+run/validation-retrieve.py
+run/validation-retrieve/
+run/validation-retrieve.log

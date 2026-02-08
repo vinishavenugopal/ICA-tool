@@ -1,0 +1,63 @@
+# Nextflow Pipeline Launch Template
+# DRAGEN_Germline_Whole_Genome_4-3-13 
+# Gets updated with sample FQs that pass QC
+
+static_inputs: &static_inputs
+  ref_tar:               fil.ef836ded2a4145ca91e408dc4483ed73 # hg38-alt_masked.graph.cnv.hla.rna_v4.tar.gz in Illumina Bundle
+  qc_coverage_region_beds: fil.afaf2cf74277450cf1ae08ddd612e08b # GRCh38_ManeSelect_coding_regions_annotated.bed
+
+common_params: &common_params
+  enable_map_align:                true
+  enable_map_align_output:         true
+  output_format:                   BAM
+  enable_duplicate_marking:        true
+  
+  enable_variant_caller:           true
+  vc_emit_ref_confidence:          GVCF
+  vc_enable_vcf_output:            true
+  vc_enable_mapq_zero_regions:     true
+  vc_ml_enable_recalibration:       true
+  vc_enable_mosaic_detection:       true
+  
+  enable_mrjd:                      true
+  mrjd_enable_high_sensitivity_mode: true
+
+  enable_cnv:                      true
+  cnv_segmentation_mode:           SLM
+  enable_sv:                       true
+
+  repeat_genotype_enable:           true
+  repeat_genotype_use_catalog:      expanded
+  enable_vntr:                      true
+
+  qc_coverage_reports:             full_res cov_report
+
+  enable_hla:                        true
+  hla-enable-class-2:                 true
+  enable_star_allele:                true
+  enable_targeted:                   true
+
+  enable_variant_annotation:       true
+  variant_annotation_assembly:     GRCh38
+
+  checkfingerprint_enable_vcf_comparison: false
+  enable_dragen_reports:           true
+  samples_per_node:                1
+
+
+
+pipeline_blueprints:
+  - &germ_wgs_tpl
+    pipeline_name:  DRAGEN_Germline_Whole_Genome_4-3-13
+    parameters:     *common_params
+    inputs:         *static_inputs
+
+###################
+# Input Sample ID #
+###################
+#jobs:
+#  - <<: *germ_wgs_tpl
+#    inputs:
+#      <<: *germ_wgs_tpl.inputs
+#      fastqs: "{{ all_ids_csv }}"
+

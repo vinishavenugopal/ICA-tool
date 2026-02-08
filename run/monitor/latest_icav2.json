@@ -1,0 +1,61 @@
+{
+	"items": [
+		{
+			"details": {
+				"application": {
+					"id": "5882db92-a55c-433c-951a-c48df659bcc3",
+					"name": "BaseSpace Sequence Hub"
+				},
+				"creatorId": "60be6051-1ff5-4801-871b-c1d24e695e6b",
+				"dataType": "FOLDER",
+				"fileSizeInBytes": 0,
+				"name": "WGS_S4_2025-09-18-Final_VAM_39812b_0885cb-3c04feaf-4c07-4d33-81c1-64f8969253c1",
+				"owningProjectId": "a7208a06-2a83-4ae8-90bc-6997889754f0",
+				"owningProjectName": "BSSH CGL_Bioinformatics",
+				"path": "/ilmn-analyses/WGS_S4_2025-09-18-Final_VAM_39812b_0885cb-3c04feaf-4c07-4d33-81c1-64f8969253c1/",
+				"region": {
+					"cityName": "North Virginia",
+					"code": "US",
+					"country": {
+						"code": "US",
+						"id": "99f932f8-bc5b-419c-854c-872a5a00cbae",
+						"name": "United States",
+						"ownerId": "499bfe9d-85bd-4588-ba70-fbc2f664bb9e",
+						"region": "earth",
+						"tenantId": "9fec8354-853b-4ee5-b211-eb03e484d876",
+						"tenantName": "Illumina",
+						"timeCreated": "2021-10-29T09:44:26Z",
+						"timeModified": "2021-10-29T09:44:26Z"
+					},
+					"id": "c39b1feb-3e94-4440-805e-45e0c76462bf",
+					"ownerId": "8ec463f6-1acb-341b-b321-043c39d8716a",
+					"tenantId": "f91bb1a0-c55f-4bce-8014-b2e60c0ec7d3",
+					"tenantName": "ica-cp-admin",
+					"timeCreated": "2021-11-05T09:57:38Z",
+					"timeModified": "2025-08-13T11:54:23Z"
+				},
+				"status": "AVAILABLE",
+				"storedForTheFirstTimeAt": "2025-09-20T18:59:34Z",
+				"tags": {
+					"connectorTags": [],
+					"referenceTags": [],
+					"runInTags": [],
+					"runOutTags": [
+						"WGS_S4_2025-09-18-Final_VAM_39812b_0885cb"
+					],
+					"technicalTags": [],
+					"userTags": []
+				},
+				"tenantId": "44d12b1b-2df3-4670-a136-9e8faa284145",
+				"tenantName": "PCH-CGL",
+				"timeCreated": "2025-09-20T18:59:34Z",
+				"timeModified": "2025-09-23T17:20:42Z"
+			},
+			"folderDetails": {
+				"nonIndexed": false
+			},
+			"id": "fol.d24f9d3a0156443a707a08ddf621da9b",
+			"urn": "urn:ilmn:ica:region:c39b1feb-3e94-4440-805e-45e0c76462bf:data:fol.d24f9d3a0156443a707a08ddf621da9b#/ilmn-analyses/WGS_S4_2025-09-18-Final_VAM_39812b_0885cb-3c04feaf-4c07-4d33-81c1-64f8969253c1/"
+		}
+	]
+}
